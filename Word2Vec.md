@@ -8,7 +8,7 @@ Here is a basic usage.
 ```
 
 Above exmaple specifies hidden size as 100 and learn `your-training-path.tok` with 6 workers as options, see Parameters section of this page for more details.
-`your-training-file.tok` should have tokenized lines, you can find [[Word-Counting.md]] for more details.
+`your-training-file.tok` should have tokenized lines, you can find [[Word-Counting]] for more details.
 Once learning finished, you can see learned model at model-save-path with .w2v and .w2v.em extensions.
 Then embeddings are l2-normalized automatically.
 
