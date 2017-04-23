@@ -1,4 +1,4 @@
-Now prism has word2vec learns by skip-gram with negative-sampling
+Now prism has word2vec learns by skip-gram with negative-sampling.
 Here is a basic usage.
 
 ```clojure
@@ -36,7 +36,7 @@ Word embeddings are represented as float-array, so if you want to see their valu
 
 ## Arguments of `make-word2vec`
 
-- `your-trainig-path`: path to your dataset which contains tokenized lines. See [[Word-Counting]] about .tok file.
+- `your-trainig-path.tok`: path to your dataset which contains tokenized lines. See [[Word-Counting]] about .tok file.
 - `model-save-path`: learned model will save at this place. Extensions of .w2v and .w2v.em will automatically added to its given value.
 - `hidden`: embedding size of words, or number of hidden units of neural network
 - `options`: See next section. You can set these values as hash-map.
