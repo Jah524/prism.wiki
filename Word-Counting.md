@@ -7,7 +7,7 @@ Here is a example usage.
 
 ```clojure
 (use 'prism.util)
-(def wc (make-wc your-tok-path options))
+(def wc (make-wc your-tok-path {:min-count 10 :workers 6}))
 
 ;; once finished conting, you can get frequency of words
 (get wc "word1")
@@ -16,6 +16,7 @@ Here is a example usage.
 
 `your-tok-path`: path to your `.tok` file.
 And you can give optional parameters to the function.
+Inside of a () represents default value of each parameters.
 
 - `min-count`: remove low frequency words (`5`)
 - `wc`: initial word count maps (`{}`)

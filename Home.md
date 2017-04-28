@@ -16,4 +16,4 @@ Prism is a neural network library includes following models.
 - [[RNNLM]]
 - [[Feed-Forward]]
 - [[LSTM]]
-- [[Encoder-Decoder]]
+
