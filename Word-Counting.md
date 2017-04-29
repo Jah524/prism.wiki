@@ -1,7 +1,7 @@
-we often need frequency of words while going through a natural language processing.
+We often need frequency of words while going through a natural language processing.
 So, Prism provides `make-wc` (word-counting) as basic feature.
 It reads `.tok` file you specified and counts a word frequency.
-Prism expects `.tok` files have tokenized word lines with spaces in any language.
+Prism expects `.tok` files have tokenized word lines in any language.
 (note, `.tok` is just a text file, we call it for convenience)
 
 Inside of `.tok` looks like this.
