@@ -1,16 +1,25 @@
 we often need frequency of words while going through a natural language processing.
 So, Prism provides `make-wc` (word-counting) as basic feature.
 It reads `.tok` file you specified and counts a word frequency.
-Prism expects .tok files have tokenized word lines with spaces.
+Prism expects `.tok` files have tokenized word lines with spaces in any language.
+(note, `.tok` is just a text file, we call it for convenience)
 
-Here is a example usage.
+Inside of `.tok` looks like this.
+
+```example.tok
+Clojure is a dialect of Lisp and shares with Lisp the code-as-data philosophy and a powerful macro system
+Clojure と は Java 仮想 マシン 上 で 動く Lisp 系　関数 型 言語 で ある
+Comme n’importe quel autre Lisp, la syntaxe de Clojure est basée sur les S-expressions
+```
+
+And here is a example usage.
 
 ```clojure
 (use 'prism.util)
 (def wc (make-wc your-tok-path {:min-count 10 :workers 6}))
 
 ;; once finished conting, you can get frequency of words
-(get wc "word1")
+(get wc "Clojure") ; => 42
 
 ```
 

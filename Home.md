@@ -7,11 +7,12 @@ Prism is a neural network library includes following models.
 - as prediction model
   + Feed-Forward model
   + LSTM (recurrent neural network)
-  + Encoder-Decoder
+
 
 ## How to use
 
 - [[Word-Counting]]
+- [[Using-Native-Arrays]]
 - [[Word2Vec]]
 - [[RNNLM]]
 - [[Feed-Forward]]

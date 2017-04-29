@@ -4,7 +4,7 @@ Here is a basic usage.
 ```clojure
 (use 'prism.nlp.word2vec)
 
-(make-word2vec your-training-path.tok model-save-path 100 {:workers 6})
+(def model (make-word2vec your-training-path.tok model-save-path 100 {:workers 6}))
 ```
 
 Above exmaple specifies hidden size as 100 and learn `your-training-path.tok` with 6 workers as options, see Parameters section of this page for more details.
@@ -15,15 +15,15 @@ Then embeddings are l2-normalized automatically.
 You can use learned word-embedding as following steps.
 
 ```clojure
-(use 'prism.util)
-(def em (load-model your-save-path.w2v.em))
+(require '[prism.nlp.word2vec :as w2v])
+(def em (w2v/load-embedding "your-save-path.w2v.em" nil))
 
 (word2vec em "word");-> you got something like #object["[F" 0x22f4f82c "[F@22f4f82c"]
-(vec (word2vec em "word"))
+(seq (word2vec em "word"))
 
 ```
 
-Word embeddings are represented as float-array, so if you want to see their values you can use `vec` or `clojure.pprint/pprint` functions.
+Word embeddings are represented as float-array, so if you want to see their values you can use `seq` or `clojure.pprint/pprint` functions.
 
 
 ## Work on embeddings
@@ -60,4 +60,6 @@ Inside of a () represents default value of each parameters.
   + `wc`: initial word count maps (`{}`)
   + `workers`: same as previous one
   + `interval-ms`: same as previous one
+
+## Pretrained model
 
