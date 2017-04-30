@@ -2,9 +2,9 @@ Now prism has word2vec learns by skip-gram with negative-sampling.
 Here is a basic usage.
 
 ```clojure
-(use 'prism.nlp.word2vec)
+(require '[prism.nlp.word2vec :as w2v])
 
-(def model (make-word2vec your-training-path.tok model-save-path 100 {:workers 6}))
+(def model (w2v/make-word2vec your-training-path.tok model-save-path 100 {:workers 6}))
 ```
 
 Above exmaple specifies hidden size as 100 and learn `your-training-path.tok` with 6 workers as options, see Parameters section of this page for more details.
@@ -34,6 +34,26 @@ Word embeddings are represented as float-array, so if you want to see their valu
 (prism.util/similarity (word2vec em "word1") (word2vec em "word2"))
 ```
 
+## Using native array for matrix computation
+
+- learning phase
+
+```
+(require '[matrix.native :as n])
+(require '[prism.nlp.word2vec :as w2v])
+
+(def model (make-word2vec your-training-path.tok model-save-path 100 {:workers 6 :matrix-kit n/native-matrix-kit}))
+```
+
+- loading model with native-arrays
+
+```
+(require '[prism.nlp.word2vec :as w2v])
+(w2v/load-model "your-save-path.w2v.em" n/native-matrix-kit)
+```
+
+See [[Using-Native-Arrays]] for more detail.
+
 ## Arguments of `make-word2vec`
 
 - `your-trainig-path.tok`: path to your dataset which contains tokenized lines. See [[Word-Counting]] about .tok file.
@@ -61,5 +81,8 @@ Inside of a () represents default value of each parameters.
   + `workers`: same as previous one
   + `interval-ms`: same as previous one
 
+<!--
+
 ## Pretrained model
 
+-->
