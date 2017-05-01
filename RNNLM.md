@@ -49,8 +49,7 @@ See [[Using-Native-Arrays]] for more detail.
   + `workers`: number of threads (`4`)
   + `interval-ms`: progression is showed continuously with its given value(`60000` = 1 minute)
   + `skip-lines`: skip lines on given training-file (`0`)
-  + `snapshot`: when take snapshot,(`60` = 1 hour when interval-ms is set 60000)
-  + `snapshot-path`: where to snapshot saved (no default, snapshot doesn't created unless you give this parameter)
+  + `snapshot`: when model takes snapshot,(`60` = 1 hour when interval-ms is set 60000, if you want to disabled to create snapshot, specify `0`)
 
 - and these parameters will pass to word-count function comes from [[Word-Counting]]
   + `min-count`: remove low frequency words (`5`)
