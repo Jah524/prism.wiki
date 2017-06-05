@@ -42,12 +42,13 @@ Word embeddings are represented as float-array, so if you want to see their valu
 (require '[matrix.native :as n])
 (require '[prism.nlp.word2vec :as w2v])
 
-(def model (make-word2vec "your-training-path.tok" "model-save-path" 100 {:workers 6 :matrix-kit n/native-matrix-kit}))
+(def model (w2v/make-word2vec "your-training-path.tok" "model-save-path" 100 {:workers 6 :matrix-kit n/native-matrix-kit}))
 ```
 
 - loading model with native-arrays
 
 ```
+(require '[matrix.native :as n])
 (require '[prism.nlp.word2vec :as w2v])
 (def model (w2v/load-model "your-save-path.w2v" n/native-matrix-kit))
 (def em (w2v/load-embedding "your-save-path.w2v.em" n/native-matrix-kit))

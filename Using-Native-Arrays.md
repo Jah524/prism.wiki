@@ -18,7 +18,7 @@ Now I share how to install `[uncomplicat/neanderthal "0.9.0"]` with `MKL` in my 
 (I also tried to install on Ubuntu 14.04 and got no problem, Sorry for Windows I haven't tried yet.)
 
 Here, I suppose you already install Intel MKL library and got Error like `Library not loaded`.
-@rpath had a issue for its security and was disabled, so `neanderthal` couldn't find that libraries.
+@rpath has a issue for its security and was disabled, so `neanderthal` couldn't find that libraries.
 I tried dirty way to copy `*.dylib` to my `/usr/local/lib`.
 
 ```
