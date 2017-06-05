@@ -3,18 +3,19 @@ Prism is a neural network library includes following models.
 - as natural language processing
   + Word2Vec
   + RNNLM
+  + Skip-Thought
 
-- as prediction model
+- as basic neural network model
   + Feed-Forward model
-  + LSTM (recurrent neural network)
-
+  + RNN (standard, LSTM, GRU)
+  + encoder-decoder (LSTM, GRU)
 
 ## How to use
 
 - [[Word-Counting]]
-- [[Using-Native-Arrays]]
 - [[Word2Vec]]
 - [[RNNLM]]
 - [[Feed-Forward]]
-- [[LSTM]]
+- [[RNN]]
+
 
