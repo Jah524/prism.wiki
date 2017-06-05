@@ -12,10 +12,13 @@ Prism is a neural network library includes following models.
 
 ## How to use
 
-- [[Word-Counting]]
-- [[Word2Vec]]
-- [[RNNLM]]
-- [[Feed-Forward]]
-- [[RNN]]
+- basic neural network models
+  + [[Feed-Forward]]
+  + [[RNN]]
+  + [[Encoder-Decoder]]
+- natural language processing
+  + [[Word-Counting]]
+  + [[Word2Vec]]
+  + [[RNNLM]]
 
 

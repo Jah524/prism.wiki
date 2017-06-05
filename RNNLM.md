@@ -3,42 +3,17 @@ Prism provides Reccurent Neural Netowork Language Model(RNNLM) which predicts ne
 
 ```clojure
 (require '[prism.nlp.rnnlm :as rnnlm])
+(def rnnlm (rnnlm/make-rnnlm "your-training-path" "model-save-path.rnnlm" 100 :gru {:workers 2 :negative 5}))
 
-(def rnnlm (rnnlm/make-rnnlm "your-training-path" "model-save-path" 100 {:workers 4 :negative 10}))
-;; see above section to get to know about these arguments and parameters
-;; RNNLM model has .rnnlm extenstion
-
-(require '[prism.nlp.rnnlm :as rnnlm])
-(def rnnlm (rnnlm/load-model "your-save-path.rnnlm" nil))
+(require '[prism.util :as util])
+(def rnnlm (util/load-model "your-save-path.rnnlm"))
 
 ;; you can take distributed representation of text or phrase
-(text-vector rnnlm ["word1" "word2" "word3"])
+(rnnlm/text-vector rnnlm ["word1" "word2" "word3"]) => #vectorz/vector [0.5559875183548029,0.6338452816753448,0.49570920352227194 ...]
 
 ;; and resume train, model-path represents your-save-path.rnnlm
-(resume-train "your-training-path" "model-path" {:workers 4})
+(rnnlm/resume-train "your-training-path" "model-path.rnnlm" {:workers 4})
 ```
-
-## Using native array for matrix computation
-
-- learning phase
-
-```
-(require '[matrix.native :as n])
-(require :reload '[prism.nlp.rnnlm :as rnnlm])
-
-(def rnnlm (rnnlm/make-rnnlm "your-training-path" "model-save-path" 100 {:workers 4 :negative 10 :matrix-kit n/native-matrix-kit}))
-(def rnnlm (resume-train "your-training-path" "model-path" {:workers 4 :matrix-kit n/native-matrix-kit}))
-
-```
-
-- loading model with native-arrays
-
-```
-(require '[prism.nlp.rnnlm :as rnnlm])
-(def rnnlm (rnnlm/load-model "your-save-path.rnnlm" n/native-matrix-kit))
-```
-
-See [[Using-Native-Arrays]] for more detail.
 
 ## Optional parameters
 
