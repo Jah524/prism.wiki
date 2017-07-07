@@ -59,8 +59,22 @@ Inside of a () represents default value of each parameters.
   + `workers`: same as previous one
   + `interval-ms`: same as previous one
 
-<!--
+
 
 ## Pretrained model
 
--->
+
+### English
+
+#### [1 Billion Word Language Model Benchmark](http://www.statmt.org/lm-benchmark/)
+
+- [200  hidden embedding](1-billion-word-language-modeling-benchmark_200h_ns5_min10.w2v.em)
+- [1000 hidden embedding](https://s3.amazonaws.com/prism-archive/pretrained-model/1-billion-word-language-modeling-benchmark_1000h_ns5_min10.w2v.em)
+
+### Japanese
+
+#### from tweets
+
+- [200  hidden](https://s3.amazonaws.com/prism-archive/pretrained-model/twitter_Japanese_ver1_200h_ns5_min20.w2v.em)
+- [500  hidden](https://s3.amazonaws.com/prism-archive/pretrained-model/twitter_Japanese_ver1_500h_ns5_min20.w2v.em)
+- [1000 hidden](https://s3.amazonaws.com/prism-archive/pretrained-model/twitter_Japanese_ver1_1000h_ns5_min20.w2v.em)
