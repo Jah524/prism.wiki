@@ -36,7 +36,7 @@ Then you just put green button below.
 
 ### Result
 
-![example2](https://s3.amazonaws.com/prism-archive/source/example2.png)
+![example2](https://s3.amazonaws.com/prism-archive/source/visualization-result.png)
 
 You might get result figure top of the page.
 Keep in mind we use t-sne(non-deterministic) so that a result is different by trials.
