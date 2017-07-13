@@ -4,27 +4,25 @@ Let's visualize your embeddings.
 You can also try out a pretrained model at bottom of [this page](https://github.com/Jah524/prism/wiki/Word2Vec)
 
 
-## Launch tool
+## Launch Server
 
-1. launch server
-
-- on your console
+Move on to your console.
 
 ```
 git clone https://github.com/Jah524/prism.git
 lein run -m server.handler word2vec `path-to-your-embedding` --port 3003
 ```
-
-2. go to 127.0.1.1:3003 on your browser
-
+go to `127.0.1.1:3003` on your browser
 Now you can see visuallization tool
 
 ## How to use
 
+![example1](https://s3.amazonaws.com/prism-archive/source/example1.png)
+
 ### Items
 
-First you put together items you want visualize.
-Next give them by text file or manually input.
+First, you put together items you want visualize.
+Next, give them by text file or input manually.
 You can try to use [example.txt](https://s3.amazonaws.com/prism-archive/source/example.txt) (body has took from [clojure.org](https://clojure.org/)).
 
 ### t-sne parameters
@@ -38,6 +36,8 @@ You ready?
 Then you just put green button below.
 
 ### Result
+
+![example2](https://s3.amazonaws.com/prism-archive/source/example2.png)
 
 You might get result figure top of the page.
 Keep in mind we use t-sne(non-deterministic) so that a result is different by trials.
