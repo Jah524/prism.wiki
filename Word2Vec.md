@@ -68,7 +68,8 @@ Inside of a () represents default value of each parameters.
 
 #### [1 Billion Word Language Model Benchmark](http://www.statmt.org/lm-benchmark/)
 
-- [200  hidden embedding](1-billion-word-language-modeling-benchmark_200h_ns5_min10.w2v.em)
+- [200  hidden embedding](https://s3.amazonaws.com/prism-archive/pretrained-model/1-billion-word-language-modeling-benchmark_200h_ns5_min10.w2v.em)
+- [500  hidden embedding](https://s3.amazonaws.com/prism-archive/pretrained-model/1-billion-word-language-modeling-benchmark_500h_ns5_min10.w2v.em)
 - [1000 hidden embedding](https://s3.amazonaws.com/prism-archive/pretrained-model/1-billion-word-language-modeling-benchmark_1000h_ns5_min10.w2v.em)
 
 ### Japanese
