@@ -7,7 +7,7 @@ Fist sentence <eos> second sentence <eos> third sentence <eos> and more ...
 Clojure is a dialect of the Lisp programming language <eos> Clojure is a general-purpose programming language with an emphasis on functional programming <eos> It runs on the Java virtual machine and the Common Language Runtime <eos> quoted from https://en.wikipedia.org/wiki/Clojure
 ```
 
-- training file should include some delimiter <eos> of a each sentence (you know how the Skip-Thought Vectors works right?)
+- training file should include some delimiter `<eos>` of a each sentence (you know how the Skip-Thought Vectors works right?)
 - each sentence should be tokenized and delimited by whitespaces
 
 ### how to get started
