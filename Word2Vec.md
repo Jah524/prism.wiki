@@ -1,5 +1,5 @@
 Word2vec provides word representation by computing word co-occurance.
-Prism provide word2vec using skip-gram with negative-sampling.
+Prism provides word2vec using skip-gram with negative-sampling.
 Here is a basic usage.
 
 ```clojure
